@@ -20,16 +20,14 @@ html{
  /* navbar styles */
 nav {
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
-    gap: 5rem;
-    padding: 26px 8%;
     align-items: center;
-    height: 50px;
-    border-bottom: 1px solid #022a65;
+    padding: 18px 6%;
+    border-bottom: 1px solid #0b2545;
+    background-color: #030508;
     position: sticky;
     top: 0;
-    z-index: 1000; 
+    z-index: 1000;
 }
 
 nav ul{
@@ -231,4 +229,181 @@ a:hover{
 .footer p {
     color: #adb3ba;
 }
+
+/* responsive design */
+@media (max-width: 1350px) {
+  .container,
+  .aboutme-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .first-boxes {
+    margin-left: 0;
+  }
+}
  
+
+@media (max-width: 720px) {
+
+    /* Navbar */
+    nav {
+        height: auto;
+        min-height: 75px;
+        padding: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        position: sticky;
+    }
+
+    nav .logo img {
+        max-width: 75px;
+        height: auto;
+    }
+
+    .nav-main-content {
+        width: 100%;
+    }
+
+    nav ul {
+         display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+
+    nav ul a {
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+  .right-side,
+  .component-skills {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box1,
+  .box2,
+  .second-box,
+  .skills-box,
+  .cards {
+    width: min(24rem, 100%);
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+  }
+
+  .callout-card {
+    height: auto;
+    padding: 2.5rem 1.25rem;
+  }
+} 
+@media (max-width: 860px) {
+  nav {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 720px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .email-card {
+    flex-wrap: wrap;
+  }
+
+  .email-card .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .profile img {
+    width: min(220px, 70vw);
+    height: auto;
+    aspect-ratio: 1;
+  }
+}
+
+
+
+/* skills section */
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    padding: 10rem 9% 5em;
+    gap: 20px;
+    align-self: center;
+}
+
+.skills-container h1 {
+    text-align: center;
+    padding: 1px;
+    display: flex;
+    flex-direction: column;
+}
+
+.skills-list {
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+}
+
+.skills-box {
+    width: 280px;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    border: 1.5px solid #0f3460;
+    border-radius: 30px;
+    margin: 10px;
+}
+
+.skills-box:hover {
+    transform: translateY(-5px);
+    border: 1px solid #1971c2;
+    transition: 0.1s;
+}
+
+.icon-badge {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #0b2854;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1971c2;
+}
+
+.txt {
+    color: #fff;
+}
+
+.level {
+    color: #9cb5d1;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
