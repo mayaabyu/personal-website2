@@ -15,11 +15,12 @@
          <nav>
             <div class="logo"><a href="index.html"><img src="images/ logo.png" alt=""></a></div>
             <div class="nav-main-content">
+                
             <ul> 
              <li><a href="#about-section">About</a></li>
              <li><a href="#skills-section">Skills</a></li>
              <li><a href="#projects-section">Projects</a></li>
-             <li><a href="#callout-section" class="connect-link">Contact me</a></li>
+             <li><a href="#callout-section" class="connect-link">Contact</a></li>
              </ul>   
             </div>
         </nav>
@@ -90,9 +91,9 @@
                         <p>learning and creating things that matter.</p>
                       </div>
                       <div class="bottom-btn">
-                        <button><p>Open to small</p>
-                            <p> projects and </p>
-                            <p>collaborations.</p></button>
+                        <button><p>Open to small
+                             projects and 
+                            collaborations.</p></button>
                      </div>  
                     </div>
                          
@@ -139,48 +140,44 @@
             </div>
         </div>
       </section>
-
-      <!-- skills section -->
-       <section id="skills-section">
-        <div class="skills-container">
-            <h1>My Tech Stack</h1>
-            <div class="skills-list"> 
-                <div class="skills-box">
-                    <div class="icon-badge">HT</div>
-                    <div class="txt">HTML</div>
-                    <div class="level">Comfortable</div>
-                </div>
-                <div class="skills-box">
-                    <div class="icon-badge">CS</div>
-                    <div class="txt">CSS</div>
-                    <div class="level">Comfortable</div>
-                </div>
-                <div class="skills-box">
-                    <div class="icon-badge">JS</div>
-                    <div class="txt">Java Script</div>
-                    <div class="level">Bginner</div>
-                </div>
+<!-- skills section -->
+<section id="skills-section">
+    <div class="skills-container">
+        <h1>My Tech Stack</h1>
+        <div class="skills-list">
+            <div class="skills-box">
+                <div class="icon-badge">HT</div>
+                <div class="txt">HTML</div>
+                <div class="level">Comfortable</div>
             </div>
-            <div class="skills-list"> 
-                <div class="skills-box">
-                    <div class="icon-badge">PY</div>
-                    <div class="txt">Python</div>
-                    <div class="level">Beginner</div>
-                </div>
-                <div class="skills-box">
-                     <div class="icon-badge">EX</div>
-                    <div class="txt">Excalidraw Design</div>
-                    <div class="level">Comfortable</div>
-                    </div>
-                 <div class="skills-box">
-                    <div class="icon-badge">DSA</div>
-                    <div class="txt">DSA</div>
-                    <div class="level">10+ LeetCode</div>
-                </div>
-               </div>
+            <div class="skills-box">
+                <div class="icon-badge">CS</div>
+                <div class="txt">CSS</div>
+                <div class="level">Comfortable</div>
+            </div>
+            <div class="skills-box">
+                <div class="icon-badge">JS</div>
+                <div class="txt">Java Script</div>
+                <div class="level">Beginner</div>
+            </div>
+            <div class="skills-box">
+                <div class="icon-badge">PY</div>
+                <div class="txt">Python</div>
+                <div class="level">Beginner</div>
+            </div>
+            <div class="skills-box">
+                <div class="icon-badge">EX</div>
+                <div class="txt">Excalidraw Design</div>
+                <div class="level">Comfortable</div>
+            </div>
+            <div class="skills-box">
+                <div class="icon-badge">DSA</div>
+                <div class="txt">DSA</div>
+                <div class="level">10+ LeetCode</div>
             </div>
         </div>
-       </section>
+    </div>
+</section>
 
        <!-- projects-ssection -->
 
@@ -236,3 +233,314 @@
      
 </body>
 </html>
+
+
+
+
+<!-- 
+
+
+/* for the skills section */
+ .skills-container {
+        padding: 4rem 1rem 3rem;
+    }
+
+    .skills-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .skills-box {
+        padding: 1.5rem 0.75rem;
+        gap: 0.9rem;
+        border-radius: 20px;
+    }
+    .icon-badge {
+        width: 52px;
+        height: 52px;
+        font-size: 1rem;
+    }
+    .txt {
+        font-size: 0.95rem;
+    }
+    .level {
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;   }
+} -->
+
+<!-- 
+
+@media (max-width: 767px) {
+    /* Navbar */
+      nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.1rem;
+    height: auto;
+    min-height: 75px;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    width: 100%;
+  }
+
+  nav .logo {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+  }
+
+  nav .logo img {
+    max-width: 75px;
+    height: auto;
+    display: block;
+  }
+
+  .nav-main-content {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 1rem;
+    row-gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    max-width: 260px;
+    font-size: 0.1rem;  
+
+  nav ul li {
+    flex: 0 0 auto;
+  }
+
+  nav ul a {
+    font-size: 0.1rem;
+    white-space: nowrap;
+  }
+    /* Hero section */
+    #hero-section {
+        width: 100%;
+        padding: 0.5rem 5% 2rem;
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: 100%;
+        padding: 1.5rem 0;
+        gap: 2rem;
+    }
+
+    .hero-boxes {
+        width: 100%;
+        text-align: left;
+    }
+
+    .hero-boxes h1 {
+        font-size: clamp(3rem, 12vw, 4.5rem);
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-boxes h2 {
+        font-size: 1.25rem;
+        line-height: 1.4;
+    }
+
+    .hero-boxes h3 {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    /* Social icons */
+    .socials-link {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .socials-link img {
+        width: 48px;
+        height: 48px;
+        object-fit: contain;
+    }
+/* the right side cards of the hero section */
+     .right-side {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 1.25rem;
+    }
+
+    .first-boxes {
+        display: contents;
+        margin-left: 0;
+    }
+
+    .box1,
+    .second-box,
+    .box2 {
+        grid-column: auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 0;
+        box-sizing: border-box;
+        border-radius: 22px;
+        padding: 1.5rem 1.25rem;
+    }
+
+    .box1 {
+        order: 1;
+        background-color: #022a65;
+        gap: 14px;
+    }
+
+    .box1 img {
+        display: block;
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+        margin: 0 auto 0.5rem;
+        border-radius: 16px;
+    }
+
+    .box1 h4 {
+        margin-left: 0;
+        font-size: 1.15rem;
+        color: #ffffff;
+    }
+
+    .box1 p {
+        padding: 0;
+        font-size: 0.95rem;
+        line-height: 1.55;
+        color: #b8c7de;
+    }
+
+    .second-box {
+        order: 2;
+        background-color: #022a65;
+        border: none;
+        gap: 0.75rem;
+    }
+
+    .second-box h3 {
+        padding: 0;
+        font-size: 0.85rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #4ea1ff;
+    }
+
+    .text1 {
+        padding: 0.25rem 0;
+    }
+
+    .text1 h4 {
+        margin-left: 0;
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #8fa6c7;
+        margin-bottom: 4px;
+    }
+
+    .text1 p {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.45;
+        color: #ffffff;
+    }
+
+    .bottom-btn {
+        margin-top: 0.75rem;
+        width: 100%;
+    }
+
+    .bottom-btn button {
+        width: 100%;
+        height: auto;
+        min-height: 54px;
+        margin-left: 0;
+        margin-top: 0;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background-color: #031026;
+        border: 1px solid #132d59;
+        color: #9cb2cf;
+        font-size: 0.95rem;
+        text-align: left;
+    }
+
+    .bottom-btn p {
+        margin-left: 0;
+    }
+
+    .box2 {
+        order: 3;
+        background-color: #022a65;
+        gap: 1rem;
+    }
+
+    .box2 h4 {
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    #Techstacks {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .tech-icon {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        background-color: #031026;
+    }
+
+    .tech-icon img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .box2 p {
+        font-size: 0.95rem;
+        line-height: 1.55;
+        color: #b8c7de;
+    }
+
+    .secondbox-components {
+        width: 100%;
+    }
+
+    .tech-icon {
+        max-width: 65px;
+    }
+
+    .profile img {
+        width: min(220px, 70vw);
+        height: auto;
+        aspect-ratio: 1;
+    }
+
+     
+  -->

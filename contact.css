@@ -10,8 +10,6 @@
     font-family: 'Roboto', sans-serif;
     overflow-x: visible;
  }
-     
-
 
 html{
     scroll-behavior: smooth;
@@ -230,7 +228,7 @@ a:hover{
     color: #adb3ba;
 }
 
-/* responsive design */
+ /* Responsive design for the contact page */
 @media (max-width: 1350px) {
   .container,
   .aboutme-container {
@@ -242,83 +240,28 @@ a:hover{
     margin-left: 0;
   }
 }
- 
 
-@media (max-width: 720px) {
-
-    /* Navbar */
-    nav {
-        height: auto;
-        min-height: 75px;
-        padding: 1rem;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        position: sticky;
+ @media (max-width: 767px) {
+   nav {
+     height: auto;
+     justify-content: center;
+     gap: 0.7rem; 
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
     }
 
-    nav .logo img {
-        max-width: 75px;
-        height: auto;
-    }
-
-    .nav-main-content {
-        width: 100%;
-    }
-
-    nav ul {
-         display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
-        gap: 1rem;
-        padding: 0;
-        margin: 0;
-        list-style: none;
-    }
-
-    nav ul a {
-        font-size: 0.9rem;
-        white-space: nowrap;
-    }
-  .right-side,
-  .component-skills {
-    flex-direction: column;
-    align-items: center;
+  nav ul a {
+     justify-content: center;
+     font-size: 14px;
   }
-
-  .box1,
-  .box2,
-  .second-box,
-  .skills-box,
-  .cards {
-    width: min(24rem, 100%);
-    max-width: 100%;
-    min-width: 0;
-    height: auto;
-  }
-
-  .callout-card {
-    height: auto;
-    padding: 2.5rem 1.25rem;
-  }
-} 
-@media (max-width: 860px) {
-  nav {
-    height: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.75rem;
-  }
-
-  nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
+  .logo img{
+    width: 70px;
+    height: 52px;
+    margin-right: 50px;
   }
 }
+ 
 
 @media (max-width: 720px) {
   .social-grid {
@@ -341,69 +284,4 @@ a:hover{
   }
 }
 
-
-
-/* skills section */
-.skills-container {
-    display: flex;
-    flex-direction: column;
-    padding: 10rem 9% 5em;
-    gap: 20px;
-    align-self: center;
-}
-
-.skills-container h1 {
-    text-align: center;
-    padding: 1px;
-    display: flex;
-    flex-direction: column;
-}
-
-.skills-list {
-    display: flex;
-    flex-direction: row;
-    align-self: center;
-}
-
-.skills-box {
-    width: 280px;
-    padding: 2.5rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1.25rem;
-    border: 1.5px solid #0f3460;
-    border-radius: 30px;
-    margin: 10px;
-}
-
-.skills-box:hover {
-    transform: translateY(-5px);
-    border: 1px solid #1971c2;
-    transition: 0.1s;
-}
-
-.icon-badge {
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background-color: #0b2854;
-    font-weight: 700;
-    font-size: 1.1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #1971c2;
-}
-
-.txt {
-    color: #fff;
-}
-
-.level {
-    color: #9cb5d1;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-}
+  
